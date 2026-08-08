@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vriksha Capital | SEBI Registered Research Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'cream': '#F9F8F4',
+                        'charcoal': '#1A1A1A',
+                        'forest': '#0F2E22',
+                        'sage': '#2C523D',
+                        'sage-light': '#4A6B57'
+                    },
+                    fontFamily: {
+                        'serif': ['Playfair Display', 'Georgia', 'serif'],
+                        'sans': ['Inter', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Playfair Display', serif; }
+        .trust-badge { 
+            background: linear-gradient(135deg, #0F2E22 0%, #1a3d2f 100%);
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, #F9F8F4 0%, #F0EFE9 100%);
+        }
+    </style>
+</head>
+<body class="bg-cream text-charcoal antialiased">
+    
+    <!-- Trust Banner - Top Bar -->
+    <div class="trust-badge text-white py-2 px-4">
+        <div class="max-w-6xl mx-auto flex items-center justify-center text-sm">
+            <svg class="w-4 h-4 mr-2 inline-flex" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+            </svg>
+            <span class="font-medium tracking-wide">SEBI Registered Research Analyst | INH000027788</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="border-b border-sage/20 bg-cream/80 backdrop-blur-sm sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <svg class="w-8 h-8 text-forest" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2L2 22h20L12 2zm0 4l6 13H6l6-13z"/>
+                    </svg>
+                    <span class="font-serif text-2xl font-bold text-forest">Vriksha Capital</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#strategies" class="text-charcoal hover:text-forest transition-colors font-medium">Strategies</a>
+                    <a href="#methodology" class="text-charcoal hover:text-forest transition-colors font-medium">Methodology</a>
+                    <a href="#compliance" class="text-charcoal hover:text-forest transition-colors font-medium">Compliance</a>
+                    <a href="#contact" class="px-5 py-2 bg-forest text-white rounded-md hover:bg-sage transition-colors font-medium">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section - Enhanced Hook -->
+    <section class="hero-gradient py-20 md:py-28">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Column: Content -->
+                <div>
+                    <!-- Badge -->
+                    <div class="inline-flex items-center px-4 py-2 bg-sage/10 border border-sage/30 rounded-full mb-6">
+                        <span class="text-sage font-medium text-sm">Research-led model portfolios</span>
+                    </div>
+                    
+                    <!-- H1 - The New Hook -->
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-forest leading-tight mb-6">
+                        When markets are noisy,<br/>
+                        <span class="italic">clarity becomes your edge.</span>
+                    </h1>
+                    
+                    <!-- Benefit Block - Enhanced Visual -->
+                    <div class="bg-white/60 border-l-4 border-forest p-6 mb-8 backdrop-blur-sm">
+                        <p class="text-lg text-charcoal leading-relaxed">
+                            Your benefit is clarity. We use institutional-grade, quantitative research to build resilient portfolios designed to protect your capital during downturns—so you hit your life milestones without the anxiety of daily market noise.
+                        </p>
+                    </div>
+                    
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="#strategies" class="px-8 py-4 bg-forest text-white rounded-md hover:bg-sage transition-all duration-300 font-medium text-center shadow-lg shadow-forest/20">
+                            Explore Strategies
+                        </a>
+                        <a href="#methodology" class="px-8 py-4 border-2 border-forest text-forest rounded-md hover:bg-forest hover:text-white transition-all duration-300 font-medium text-center">
+                            How it Works
+                        </a>
+                    </div>
+                    
+                    <!-- Footer Tags -->
+                    <div class="flex flex-wrap gap-3 text-sm text-sage">
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Indian equities
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Multi-asset strategies
+                        </span>
+                        <span class="flex items-center">
+                            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Transparent methodology
+                        </span>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Trust Visual -->
+                <div class="relative">
+                    <div class="bg-white rounded-xl shadow-2xl shadow-forest/10 p-8 border border-sage/20">
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 bg-forest/10 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-forest mb-1">SEBI Registered</h3>
+                                    <p class="text-sm text-charcoal/70">Fully compliant research analyst with transparent regulatory oversight</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 bg-forest/10 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-forest mb-1">Quantitative Process</h3>
+                                    <p class="text-sm text-charcoal/70">Evidence-based models remove emotion from investment decisions</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="flex-shrink-0 w-12 h-12 bg-forest/10 rounded-lg flex items-center justify-center">
+                                    <svg class="w-6 h-6 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-forest mb-1">No Conflicts</h3>
+                                    <p class="text-sm text-charcoal/70">Fee-only advice with zero commissions or hidden incentives</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8 pt-6 border-t border-sage/20">
+                            <p class="text-xs text-charcoal/60 leading-relaxed">
+                                "After years of following tips and losing money, I finally found a process I can trust. Vriksha's systematic approach gave me peace of mind."
+                            </p>
+                            <p class="text-sm font-semibold text-forest mt-2">— Long-term Subscriber</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem Section - NEW -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-forest mb-6">
+                Why most investors struggle
+            </h2>
+            <p class="text-lg text-charcoal/80 mb-12 leading-relaxed">
+                The market isn't the problem. The noise is.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-red-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-forest mb-2">Information Overload</h3>
+                    <p class="text-sm text-charcoal/70">Conflicting advice from finfluencers, news channels, and well-meaning friends</p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-red-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-forest mb-2">Emotional Decisions</h3>
+                    <p class="text-sm text-charcoal/70">Buying at peaks out of FOMO, selling at bottoms out of fear</p>
+                </div>
+                
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-8 h-8 text-red-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-semibold text-forest mb-2">Hidden Agendas</h3>
+                    <p class="text-sm text-charcoal/70">Advisors pushing products that pay commissions, not what's best for you</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Vriksha Advantage -->
+    <section id="methodology" class="py-20 bg-cream">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-forest mb-4">
+                    What you actually get
+                </h2>
+                <p class="text-lg text-charcoal/80 max-w-2xl mx-auto">
+                    Delegating your wealth to a disciplined, evidence-based process.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:border-forest/40 transition-all duration-300">
+                    <div class="w-14 h-14 bg-forest/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Institutional Safeguards</h3>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        Your capital is protected by quantitative risk models, not human emotion or finfluencer tips. Downside protection is engineered into the process.
+                    </p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:border-forest/40 transition-all duration-300">
+                    <div class="w-14 h-14 bg-forest/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Cognitive Offloading</h3>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        We do the deep-dive research, continuous monitoring, and disciplined rebalancing. You get your time, energy, and life back.
+                    </p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:border-forest/40 transition-all duration-300">
+                    <div class="w-14 h-14 bg-forest/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-7 h-7 text-forest" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-semibold text-forest mb-3">Unbiased Execution</h3>
+                    <p class="text-charcoal/80 leading-relaxed">
+                        We align your portfolio to your specific milestones (education, retirement), not to products that pay the highest commissions. Radical transparency.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Flow - NEW SECTION -->
+    <section class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-forest mb-4">
+                    Our process, demystified
+                </h2>
+                <p class="text-lg text-charcoal/80 max-w-2xl mx-auto">
+                    Four steps from chaos to clarity
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="text-center relative">
+                    <div class="w-16 h-16 bg-forest text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold font-serif">1</div>
+                    <h3 class="font-semibold text-forest mb-2">Understand</h3>
+                    <p class="text-sm text-charcoal/70">Your goals, timeline, and risk capacity</p>
+                    <div class="hidden md:block absolute top-8 left-full w-full h-0.5 bg-sage/30 -translate-x-1/2"></div>
+                </div>
+                
+                <div class="text-center relative">
+                    <div class="w-16 h-16 bg-forest text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold font-serif">2</div>
+                    <h3 class="font-semibold text-forest mb-2">Allocate</h3>
+                    <p class="text-sm text-charcoal/70">Strategic asset mix based on your profile</p>
+                    <div class="hidden md:block absolute top-8 left-full w-full h-0.5 bg-sage/30 -translate-x-1/2"></div>
+                </div>
+                
+                <div class="text-center relative">
+                    <div class="w-16 h-16 bg-forest text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold font-serif">3</div>
+                    <h3 class="font-semibold text-forest mb-2">Monitor</h3>
+                    <p class="text-sm text-charcoal/70">Continuous tracking against benchmarks</p>
+                    <div class="hidden md:block absolute top-8 left-full w-full h-0.5 bg-sage/30 -translate-x-1/2"></div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-forest text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold font-serif">4</div>
+                    <h3 class="font-semibold text-forest mb-2">Rebalance</h3>
+                    <p class="text-sm text-charcoal/70">Disciplined adjustments when thresholds breach</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Visualizer Section: The Philosophy -->
+    <section class="py-24 bg-[#F9F8F4] relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left: Copy -->
+                <div>
+                    <div class="inline-block px-3 py-1 mb-6 text-xs font-semibold tracking-wider text-[#2C523D] uppercase bg-green-50 rounded-full border border-green-100">
+                        Our Philosophy
+                    </div>
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold text-[#1A1A1A] mb-6 leading-tight">
+                        Calm in the chaos.<br>
+                        <span class="text-[#2C523D]">Engineered by design.</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+                        Most investors lose money not because of bad markets, but because of bad behavior. 
+                        Our visual framework represents our core promise: a structured, unemotional approach 
+                        that filters out noise and focuses on long-term compounding.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-[#0F2E22] mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-gray-700">Quantitative risk filtering before entry</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-[#0F2E22] mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-gray-700">Disciplined rebalancing rules</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-[#0F2E22] mr-3 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                            <span class="text-gray-700">Psychology-aware asset allocation</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Right: Animated CSS/SVG Visualizer (Auto-playing "Video") -->
+                <div class="relative aspect-video bg-[#F9F8F4] rounded-xl shadow-2xl border border-gray-100 overflow-hidden flex items-center justify-center">
+                    <!-- Background Grid -->
+                    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#0F2E22 1px, transparent 1px); background-size: 20px 20px;"></div>
+                    
+                    <!-- The Animation Container -->
+                    <div class="relative w-64 h-64">
+                        <!-- Outer Ring (Protection) -->
+                        <div class="absolute inset-0 border-2 border-[#2C523D]/20 rounded-full animate-[spin_10s_linear_infinite]"></div>
+                        <div class="absolute inset-4 border border-[#2C523D]/30 rounded-full animate-[spin_15s_linear_infinite_reverse]"></div>
+                        
+                        <!-- Core (Stability) -->
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-32 h-32 bg-[#0F2E22] rounded-full opacity-90 shadow-lg animate-pulse"></div>
+                            <div class="absolute w-24 h-24 bg-white/10 rounded-full backdrop-blur-sm border border-white/20"></div>
+                        </div>
+
+                        <!-- Orbiting Elements (Assets) -->
+                        <div class="absolute inset-0 animate-[spin_8s_linear_infinite]">
+                            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-4 h-4 bg-[#2C523D] rounded-full shadow-md"></div>
+                            <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 w-3 h-3 bg-[#2C523D]/60 rounded-full shadow-md"></div>
+                        </div>
+                        <div class="absolute inset-0 animate-[spin_12s_linear_infinite_reverse]">
+                            <div class="absolute top-1/2 right-0 translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-[#2C523D]/80 rounded-full shadow-md"></div>
+                            <div class="absolute top-1/2 left-0 -translate-x-1/2 -translate-y-1/2 w-2 h-2 bg-[#2C523D]/40 rounded-full shadow-md"></div>
+                        </div>
+                    </div>
+
+                    <!-- Overlay Text -->
+                    <div class="absolute bottom-6 left-6 right-6">
+                        <p class="text-xs font-mono text-[#2C523D] bg-white/80 backdrop-blur px-3 py-2 rounded inline-block shadow-sm">
+                            ● System Active: Risk-Adjusted Mode
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animated Process Flow Section: Dark Theme -->
+    <section class="py-24 bg-[#0F2E22] text-white relative overflow-hidden">
+        <!-- Decorative Background -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-[#2C523D] rounded-full filter blur-3xl opacity-20 -translate-y-1/2 translate-x-1/2"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-[#2C523D] rounded-full filter blur-3xl opacity-20 translate-y-1/2 -translate-x-1/2"></div>
+
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl md:text-4xl font-serif font-bold mb-4">From Research to Reality</h2>
+                <p class="text-green-100/80 text-lg">No black boxes. Just a transparent, repeatable process.</p>
+            </div>
+
+            <!-- Process Flow Animation -->
+            <div class="relative">
+                <!-- Connecting Line -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-[#2C523D] to-transparent -translate-y-1/2"></div>
+
+                <div class="grid md:grid-cols-4 gap-8">
+                    <!-- Step 1 -->
+                    <div class="relative group">
+                        <div class="bg-[#1a4232] border border-[#2C523D] p-8 rounded-lg shadow-xl hover:border-[#4ade80] transition-colors duration-500 h-full flex flex-col items-center text-center">
+                            <div class="w-16 h-16 mb-6 bg-[#0F2E22] rounded-full flex items-center justify-center border border-[#2C523D] group-hover:scale-110 transition-transform duration-500">
+                                <svg class="w-8 h-8 text-[#4ade80]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"></path></svg>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold mb-2">1. Quantitative Screening</h3>
+                            <p class="text-sm text-green-200/70">Filtering 5000+ stocks through strict financial health and momentum parameters.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative group">
+                        <div class="bg-[#1a4232] border border-[#2C523D] p-8 rounded-lg shadow-xl hover:border-[#4ade80] transition-colors duration-500 h-full flex flex-col items-center text-center">
+                            <div class="w-16 h-16 mb-6 bg-[#0F2E22] rounded-full flex items-center justify-center border border-[#2C523D] group-hover:scale-110 transition-transform duration-500">
+                                <svg class="w-8 h-8 text-[#4ade80]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.384-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold mb-2">2. Deep-Dive Research</h3>
+                            <p class="text-sm text-green-200/70">Qualitative analysis of management integrity, moats, and industry tailwinds.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative group">
+                        <div class="bg-[#1a4232] border border-[#2C523D] p-8 rounded-lg shadow-xl hover:border-[#4ade80] transition-colors duration-500 h-full flex flex-col items-center text-center">
+                            <div class="w-16 h-16 mb-6 bg-[#0F2E22] rounded-full flex items-center justify-center border border-[#2C523D] group-hover:scale-110 transition-transform duration-500">
+                                <svg class="w-8 h-8 text-[#4ade80]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold mb-2">3. Model Construction</h3>
+                            <p class="text-sm text-green-200/70">Building diversified portfolios with defined position sizing and risk limits.</p>
+                        </div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative group">
+                        <div class="bg-[#1a4232] border border-[#2C523D] p-8 rounded-lg shadow-xl hover:border-[#4ade80] transition-colors duration-500 h-full flex flex-col items-center text-center">
+                            <div class="w-16 h-16 mb-6 bg-[#0F2E22] rounded-full flex items-center justify-center border border-[#2C523D] group-hover:scale-110 transition-transform duration-500">
+                                <svg class="w-8 h-8 text-[#4ade80]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h3 class="text-xl font-serif font-bold mb-2">4. Continuous Monitoring</h3>
+                            <p class="text-sm text-green-200/70">Regular reviews, rebalancing alerts, and thesis validation checks.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategy Catalog -->
+    <section id="strategies" class="py-20 bg-cream">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-forest mb-4">
+                    What does your portfolio need?
+                </h2>
+                <p class="text-lg text-charcoal/80 max-w-2xl mx-auto">
+                    Start with the role you want a strategy to play. A filter, not a quiz.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Card 1: Mahogany Family -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 group">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest mb-2">Mahogany Family</h3>
+                            <p class="text-sage font-medium text-sm">Long-term anchor strategy</p>
+                        </div>
+                        <svg class="w-6 h-6 text-sage group-hover:text-forest transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                    <p class="text-charcoal/80 leading-relaxed mb-6">
+                        A steadier core. I need a long-term anchor before adding sharper bets. Start with durable allocation and broad participation.
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Broad market participation
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Lower turnover, tax-efficient
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Foundation for satellite bets
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center text-forest font-medium hover:text-sage transition-colors">
+                        Learn more
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <!-- Card 2: Bamboo Family -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 group">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest mb-2">Bamboo Family</h3>
+                            <p class="text-sage font-medium text-sm">Rules-based momentum</p>
+                        </div>
+                        <svg class="w-6 h-6 text-sage group-hover:text-forest transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                    <p class="text-charcoal/80 leading-relaxed mb-6">
+                        More growth participation. I want rules-based equity momentum with clear guardrails. Built for trend participation and 3Y+ patience.
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Quantitative momentum signals
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Systematic entry and exit rules
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Requires 3+ year horizon
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center text-forest font-medium hover:text-sage transition-colors">
+                        Learn more
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <!-- Card 3: Banyan Family -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 group">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest mb-2">Banyan Family</h3>
+                            <p class="text-sage font-medium text-sm">Resilient equity exposure</p>
+                        </div>
+                        <svg class="w-6 h-6 text-sage group-hover:text-forest transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                    <p class="text-charcoal/80 leading-relaxed mb-6">
+                        A smoother equity ride. I can take equity risk, but want breadth and drawdown awareness. Systems that emphasize resilience.
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Diversified across sectors
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Drawdown monitoring alerts
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Balanced risk-return profile
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center text-forest font-medium hover:text-sage transition-colors">
+                        Learn more
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <!-- Card 4: Multi-Asset Family -->
+                <div class="bg-white p-8 rounded-xl shadow-lg shadow-forest/5 border border-sage/20 hover:shadow-xl hover:shadow-forest/10 transition-all duration-300 group">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h3 class="text-2xl font-bold text-forest mb-2">Multi-Asset Family</h3>
+                            <p class="text-sage font-medium text-sm">Balanced income approach</p>
+                        </div>
+                        <svg class="w-6 h-6 text-sage group-hover:text-forest transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </div>
+                    <p class="text-charcoal/80 leading-relaxed mb-6">
+                        Better balance and income. I want portfolio ballast, income, and inflation-aware exposure to complement concentrated equity.
+                    </p>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Debt + equity + gold allocation
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Regular income generation
+                        </li>
+                        <li class="flex items-center text-sm text-charcoal/70">
+                            <svg class="w-4 h-4 text-forest mr-2" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                            </svg>
+                            Inflation hedging components
+                        </li>
+                    </ul>
+                    <a href="#contact" class="inline-flex items-center text-forest font-medium hover:text-sage transition-colors">
+                        Learn more
+                        <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Compliance & Trust Section - NEW -->
+    <section id="compliance" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-6">
+            <div class="bg-cream rounded-xl p-8 md:p-12 border border-sage/20">
+                <div class="flex items-start space-x-4 mb-8">
+                    <svg class="w-8 h-8 text-forest flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                    <div>
+                        <h2 class="text-2xl font-bold text-forest mb-4">Why compliance matters to you</h2>
+                        <p class="text-charcoal/80 leading-relaxed mb-6">
+                            SEBI registration isn't just a regulatory requirement—it's your protection. As a registered Research Analyst, we operate under strict guidelines that ensure:
+                        </p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-forest mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-charcoal/80"><strong>Transparency:</strong> All recommendations documented with rationale</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-forest mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-charcoal/80"><strong>No conflicts:</strong> We cannot trade ahead of client recommendations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-forest mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-charcoal/80"><strong>Accountability:</strong> SEBI oversight ensures fair practices</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-forest mr-3 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-charcoal/80"><strong>Professional standards:</strong> Continuous compliance audits</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="bg-white/60 rounded-lg p-6 border-l-4 border-forest">
+                    <p class="text-sm text-charcoal/70 italic">
+                        "Unlike unregistered 'advisors' on social media, we're accountable to a regulator. Your trust is protected by law, not just promises."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-20 bg-forest">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+                Ready to replace noise with clarity?
+            </h2>
+            <p class="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
+                Join investors who've chosen systematic discipline over emotional chaos. Start with a conversation about your goals.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="mailto:hello@vrikshacapital.com" class="px-8 py-4 bg-white text-forest rounded-md hover:bg-cream transition-all duration-300 font-medium shadow-lg">
+                    Schedule a Call
+                </a>
+                <a href="#strategies" class="px-8 py-4 border-2 border-white text-white rounded-md hover:bg-white/10 transition-all duration-300 font-medium">
+                    Review Strategies First
+                </a>
+            </div>
+            <p class="text-sm text-white/60 mt-8">
+                No pressure. No sales pitch. Just clarity.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-forest text-white py-12">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 22h20L12 2zm0 4l6 13H6l6-13z"/>
+                        </svg>
+                        <span class="font-serif text-xl font-bold">Vriksha Capital</span>
+                    </div>
+                    <p class="text-white/70 text-sm">Research-led model portfolios.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-white/70">
+                        <li><a href="#strategies" class="hover:text-white transition-colors">Strategies</a></li>
+                        <li><a href="#methodology" class="hover:text-white transition-colors">Methodology</a></li>
+                        <li><a href="#compliance" class="hover:text-white transition-colors">Compliance</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Registration</h4>
+                    <p class="text-sm text-white/70">
+                        SEBI Registered Research Analyst<br/>
+                        Registration No: INH000027788
+                    </p>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 pt-8">
+                <p class="text-xs text-white/60 leading-relaxed text-justify">
+                    <strong>Disclaimer:</strong> Vriksha Capital is a SEBI Registered Research Analyst. The research and model portfolios provided are for educational and informational purposes only. We do not guarantee returns, assure profits, or promise capital protection. All investments in securities are subject to market risks. Past performance is not indicative of future results. Please read our detailed disclaimer and terms of service before making any investment decisions.
+                </p>
+                <p class="text-xs text-white/50 mt-4">
+                    © 2024 Vriksha Capital. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
